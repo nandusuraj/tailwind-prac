@@ -206,7 +206,7 @@ function App() {
           <button onClick={() => setDarkMode(value => !value)} className="mt-3 rounded-xl border border-stone-200 px-4 py-2.5 text-sm font-medium text-stone-600 transition hover:bg-stone-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800">{darkMode ? '☀ Light Mode' : '☾ Dark Mode'}</button>
           <div className="mt-4 hidden items-center gap-3 border-t border-stone-100 pt-4 dark:border-slate-800 md:flex">
             <span className="grid h-9 w-9 place-items-center rounded-full bg-brand-100 font-bold text-brand-700">M</span>
-            <div><p className="text-xs font-bold">Megha Manoj</p><p className="text-[10px] text-stone-400">Web Developer Intern</p></div>
+            <div><p className="text-xs font-bold">nandu Manoj</p><p className="text-[10px] text-stone-400">Web Developer Intern</p></div>
           </div>
         </aside>
 
@@ -215,7 +215,7 @@ function App() {
             <span>Workspace / Overview</span><span className="font-medium text-emerald-600">● Saved locally</span>
           </header>
           <section className="flex flex-wrap items-center justify-between gap-4 py-7">
-            <div><p className="mb-2 text-[10px] font-bold tracking-[.22em] text-brand-600">YOUR PERSONAL SPACE</p><h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Hello, Megha!</h1><p className="mt-1 text-sm text-stone-500 dark:text-slate-400">Stay organized. Stay in sync.</p></div>
+            <div><p className="mb-2 text-[10px] font-bold tracking-[.22em] text-brand-600">YOUR PERSONAL SPACE</p><h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Hello, nandu!</h1><p className="mt-1 text-sm text-stone-500 dark:text-slate-400">Stay organized. Stay in sync.</p></div>
             <button onClick={() => setShowForm(true)} className="rounded-xl bg-brand-600 px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-brand-700 focus:outline-none focus:ring-4 focus:ring-brand-200">＋ New Task</button>
           </section>
 
