@@ -1,0 +1,4 @@
+node_modules/
+.env
+data/analytics.json
+data/analytics.json.tmp
